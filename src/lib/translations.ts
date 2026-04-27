@@ -57,6 +57,12 @@ export const translations = {
           field: "Halkla İlişkiler ve Tanıtım",
           institution: "Kadir Has Üniversitesi",
           year: "2012 - 2016",
+        },
+        {
+          degree: "Lise",
+          field: "Genel Lise",
+          institution: "Zile Dinçerler Lisesi",
+          year: "2007 - 2011",
         }
       ],
       exp: [
@@ -198,6 +204,12 @@ export const translations = {
           field: "Public Relations and Advertising",
           institution: "Kadir Has University",
           year: "2012 - 2016",
+        },
+        {
+          degree: "High School",
+          field: "General Education",
+          institution: "Zile Dinçerler High School",
+          year: "2007 - 2011",
         }
       ],
       exp: [
